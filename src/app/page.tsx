@@ -1,8 +1,8 @@
 'use client'
 
 import { useState, useCallback, useRef, useEffect } from 'react'
+import Image from 'next/image'
 
-// Decoded at runtime only
 function getPageUrl(): string {
   return atob('aHR0cHM6Ly9uMTg2dDM2eHgtLnNwYWNlLXouYWkv')
 }
@@ -24,8 +24,22 @@ export default function Home() {
   return (
     <div className="relative w-screen h-screen overflow-hidden bg-black">
       {isLoading && (
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black/90 transition-opacity duration-500">
-          <div className="w-10 h-10 border-2 border-white/20 border-t-white rounded-full animate-spin" />
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black transition-opacity duration-500">
+          <div className="flex flex-col items-center gap-6">
+            <div className="relative w-24 h-24 animate-pulse">
+              <Image
+                src="https://www.image2url.com/r2/default/images/1779495714425-4dfa54cb-7696-48f4-9a8b-4543984365e8.png"
+                alt="LCF"
+                fill
+                className="object-contain"
+                unoptimized
+              />
+            </div>
+            <div className="w-8 h-8 border-2 border-white/20 border-t-white rounded-full animate-spin" />
+            <p className="text-white/50 text-xs font-medium tracking-[0.3em] uppercase">
+              Cargando
+            </p>
+          </div>
         </div>
       )}
 

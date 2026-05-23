@@ -13,10 +13,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Space",
-  description: "Space platform.",
+  title: "LCF - LIGA CALDENSE DE FUTBOL",
+  description: "LCF - LIGA CALDENSE DE FUTBOL",
   icons: {
-    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪐</text></svg>",
+    icon: "https://www.image2url.com/r2/default/images/1779495714425-4dfa54cb-7696-48f4-9a8b-4543984365e8.png",
+    apple: "https://www.image2url.com/r2/default/images/1779495714425-4dfa54cb-7696-48f4-9a8b-4543984365e8.png",
+  },
+  openGraph: {
+    title: "LCF - LIGA CALDENSE DE FUTBOL",
+    description: "LCF - LIGA CALDENSE DE FUTBOL",
+    images: [{
+      url: "https://www.image2url.com/r2/default/images/1779495714425-4dfa54cb-7696-48f4-9a8b-4543984365e8.png",
+    }],
   },
 };
 
