@@ -4,7 +4,7 @@ import { useState, useCallback, useRef, useEffect } from 'react'
 import Image from 'next/image'
 
 function getPageUrl(): string {
-  return atob('aHR0cHM6Ly9uMTg2dDM2eHgtLnNwYWNlLXouYWkv')
+  return atob('aHR0cHM6Ly9wcmV2aWV3LWNoYXQtOWFjZDdlOWMtNzg4OS00NmQ0LWFhZDYtNmY5NDgzMDQ3N2E2LnNwYWNlLXouYWkv')
 }
 
 export default function Home() {
